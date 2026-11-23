@@ -33,6 +33,7 @@ Source: https://github.com/AnshumanAtrey/foundit-jobs-search
 - Experience (experienceYears): 3, 2-5, 5+ (5 or more) or fresher (0); jobs whose range overlaps it; jobs that state no experience are left out.
 - Posted in the last (postedWithin): 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period.
 - Number of jobs (maxJobs): 100 by default, 0 for every match (foundit shows up to 9,600 per search and site).
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): adds the description, every place with its state and country, the qualifications and pay as numbers.
 - Remote or hybrid (workType): remote or hybrid.
 - Job type (employmentType): full-time, part-time or contract.
