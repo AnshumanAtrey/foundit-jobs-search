@@ -1,0 +1,21 @@
+{
+  "name": "foundit-jobs-search",
+  "version": "1.0.0",
+  "description": "Scrape foundit.in, founditgulf.com and seven more foundit sites: job titles, companies, years of experience, skills, pay and posting dates. No login.",
+  "mcpServers": {
+    "foundit-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/foundit-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
