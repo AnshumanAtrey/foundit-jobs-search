@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "foundit-jobs-search": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/foundit-jobs-search"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "foundit-jobs-search",
+  "displayName": "Foundit Jobs Scraper & API - Monster India, Gulf & Singapore",
+  "description": "Scrape foundit.in, founditgulf.com and seven more foundit sites: job titles, companies, years of experience, skills, pay and posting dates. No login.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/foundit-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/foundit-jobs-search",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "foundit-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "foundit-jobs-search",
+      "source": "./",
+      "description": "Scrape foundit.in, founditgulf.com and seven more foundit sites: job titles, companies, years of experience, skills, pay and posting dates. No login."
+    }
+  ]
+}
